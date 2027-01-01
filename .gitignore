@@ -1,0 +1,22 @@
+# Godot generated/editor caches
+.godot/
+.import/
+*.tmp
+*.log
+# Builds and export artifacts
+build/
+dist/
+exports/
+*.exe
+*.pck
+*.x86_64
+*.app/
+*.dmg
+# General
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
